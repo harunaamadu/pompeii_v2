@@ -1,0 +1,6 @@
+{
+  "name": "Pompeii",
+  "description": "Modern e-commerce storefront with fast checkout, personalized recommendations, dark mode, and real-time inventory tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
